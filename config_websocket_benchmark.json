@@ -1,0 +1,19 @@
+{
+  "servers": [
+    {
+      "name": "codemode-sqlite-mcp (Go)",
+      "command": "codemode-sqlite-mcp",
+      "args": ["--mode=stdio", "--db=/Users/arsheenali/dev/test-mcp/ws_codemode.db"]
+    },
+    {
+      "name": "cnosuke/mcp-sqlite (Go)",
+      "command": "mcp-sqlite",
+      "args": ["server", "-c", "/Users/arsheenali/dev/test-mcp/cnosuke-ws-config.yml"]
+    },
+    {
+      "name": "mcp-server-sqlite (Python)",
+      "command": "/Users/arsheenali/.local/bin/uvx",
+      "args": ["mcp-server-sqlite", "--db-path", "/Users/arsheenali/dev/test-mcp/ws_python.db"]
+    }
+  ]
+}

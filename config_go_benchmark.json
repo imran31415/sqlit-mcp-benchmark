@@ -1,0 +1,14 @@
+{
+  "servers": [
+    {
+      "name": "codemode-sqlite-mcp (Go)",
+      "command": "codemode-sqlite-mcp",
+      "args": ["--mode=stdio", "--db=/Users/arsheenali/dev/test-mcp/go_ws_codemode.db"]
+    },
+    {
+      "name": "cnosuke/mcp-sqlite (Go)",
+      "command": "mcp-sqlite",
+      "args": ["server", "-c", "/Users/arsheenali/dev/test-mcp/cnosuke-go-ws-config.yml"]
+    }
+  ]
+}

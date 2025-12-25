@@ -1,0 +1,42 @@
+# Binaries
+mcp-chat
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Config files with sensitive data
+cnosuke-*.yml
+!cnosuke-*.yml.example
+
+# Go build artifacts
+*.test
+*.out
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log

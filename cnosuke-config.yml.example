@@ -1,0 +1,5 @@
+log: ''
+debug: false
+
+sqlite:
+  path: '/path/to/your/database.db'
